@@ -1,0 +1,1 @@
+YOLOv5, training, CUDA
