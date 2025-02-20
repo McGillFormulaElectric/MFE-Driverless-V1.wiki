@@ -1,7 +1,13 @@
 ## Sidebar
 
-- [Home](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki)
+- [Overview](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki)
 - [Perception](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Perception)
     - [Camera](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Camera)
          - [Vision](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Vision)
     - [LiDAR](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/LiDAR)
+    - [Perception Resources](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Perception-Resources)
+- [Planning](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Planning)
+    - [Planning Resources](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Planning-Resources)
+- [Controls](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Controls)
+- [General Resources](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/General-Resources)
+
