@@ -5,6 +5,7 @@
     - [Camera](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Camera)
          - [Vision](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Vision)
     - [LiDAR](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/LiDAR)
+        - [Ground Removal](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Ground-Removal)
     - [Perception Resources](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Perception-Resources)
 - [Planning](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Planning)
     - [Planning Resources](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Planning-Resources)
