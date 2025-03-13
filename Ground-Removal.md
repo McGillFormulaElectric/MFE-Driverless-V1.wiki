@@ -1,1 +1,1 @@
-algs. RANSAC
+Currently runs: Voxel downsampling (evenly makes the data more sparse), removes outliers (more than certain amount of std devs away from the mean), RANSAC on the xy plane, then remove inliers to output the ground-removed version
