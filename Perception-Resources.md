@@ -1,4 +1,4 @@
 ## Camera
 
 ## LiDAR
-AMZ LiDAR processing example [here](https://statics.teams.cdn.office.net/evergreen-assets/safelinks/1/atp-safelinks.html)
+AMZ LiDAR processing example [here](https://www.youtube.com/watch?v=ir_uqEYuT84&list=LL&index=13)
