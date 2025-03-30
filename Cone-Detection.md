@@ -1,6 +1,8 @@
 # Cluster Detection and Filtering
 **Cluster Detection** is vital for the perception pipeline which takes a point cloud of objects (meaning the ground has been removed) and searches the cloud for clusters. This algorithm is completed within the cone_detection node, since it identifies clusters, then filters down those clusters to only ones of cones.
 
+DBSCAN (Density-Based Spatial Clustering of Applications with Noise) was used over other clustering algorithms because it's a density-based clustering algorithm, it can discover clusters of arbitrary shapes, it doesn't need the number of clusters to be pre-specified, and it's robust to noise and outliers, all of which are beneficial to our use-case.
+
 ## Overview
 
 File Structure: `cone_detection`
