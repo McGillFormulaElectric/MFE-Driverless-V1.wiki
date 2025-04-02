@@ -1,5 +1,5 @@
 ## Model
-YOLOv5 small
+YOLOv8 small
 
 ## Training
 Trained on the [FSOCO dataset](https://www.fsoco-dataset.com/)
