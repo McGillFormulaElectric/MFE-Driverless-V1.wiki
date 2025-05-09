@@ -12,7 +12,7 @@ A critical aspect of developing for Driverless is logging and visualizing real-t
 
 Conventionally, ROS2 is developed using Ubuntu/Linux with `RViz` and `OSRF` toolkits. However, to remain OS-agnostic, we use Docker containers with a fresh Ubuntu environment such that ROS2 code can run on any OS environment. In each of our Docker containers already includes `apt-get install` lines that install the necessary WebSocket packages for Foxglove to *look into* the Docker containers. The Dockerfile will then open a port and the **bridging scripts** for the socket to open up. Our Docker containers are configured to work on your computer's host network, therefore, any running ROS2 instance in a Docker container will also be running on your OS's local network environment. This allows ROS2's DDS layer to transport information to Foxglove for telemetry. The following diagram visualizes the full process:
 
-![Foxglove with Docker](https://github.com/user-attachments/assets/7fe5a2db-96f1-4eb2-a085-d621416d3f44)
+![Foxglove Flowchart](https://github.com/user-attachments/assets/8bcf6728-4040-4829-b2d6-d61890fd7368)
 
 ## Setup
 
