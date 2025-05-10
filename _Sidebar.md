@@ -1,7 +1,7 @@
 ## Sidebar
 
 - [Overview](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki)
-- [Testing & Telemetry](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Testing-and-Telemetry)
+- [Testing & Telemetry](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Testing-&-Telemetry)
 - [Perception](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Perception)
     - [Camera](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Camera)
          - [Training](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Training)
