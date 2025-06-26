@@ -1,6 +1,7 @@
 ## Sidebar
 
 - [Overview](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki)
+- [Jetson Quick Start](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Jetson:-Quick-Start)
 - [Testing & Telemetry](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Testing-&-Telemetry)
 - [Perception](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Perception)
     - [Camera](https://github.com/McGillFormulaElectric/MFE-Driverless-V1/wiki/Camera)
